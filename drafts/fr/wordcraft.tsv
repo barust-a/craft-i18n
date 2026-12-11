@@ -1,0 +1,127 @@
+# Drafts of locales/fr/wordcraft.tsv: rows not yet accepted by a Reviewer.
+	100%
+	<<Selection in document>>
+	a shape inside a drawing canvas is placed by the canvas
+	A window for “{name}” could not be opened, so that document has no window.
+	Accessibility findings
+	Address part
+	Address parts
+	After
+	Agents can't open or save files: there is no agent folder. Choose one below.
+	Agents can't open or save files: {error}
+	Animation effects are turned off because the window is drawn using software rendering.
+	Automatically as you type
+	Before
+	Bookmark:
+	Cap type
+	Change to Level {n}
+	Chart data
+	Chart types
+	Check Again
+	Check box
+	Choose date
+	Choose item
+	Citation Provider
+	Close\nOutline View
+	Comment edits paused. Reopen the comment with the draft.
+	Connection sites
+	Context Menu
+	Contextual Tabs
+	Convert Indents to Spaces
+	Convert Line Breaks to Paragraphs
+	Convert Spaces to Indentation
+	Cross-reference text:
+	Custom Properties
+	Dash type
+	Default (field language)
+	Default format saved.
+	Define New Bullet…
+	Delete All Comments in Document
+	Delete All Resolved Comments
+	Delete Blank Paragraphs
+	Delete Previous Sentence
+	Dictionary file:
+	Discard recovery copy
+	Emphasis Mark
+	Equation frame
+	Equation options
+	Exit Focus
+	Exit Focus (Esc)
+	Field Code
+	Field codes
+	Fit One Page
+	Flat OpenDocument Text (*.fodt)
+	Get the Missing Fonts
+	Ignore Once
+	Indent from left
+	Insert Blank Paragraphs Between
+	Inserted
+	Item Color
+	Language packs aren't available in the browser
+	Languages
+	Lasso selection
+	Layout & Properties
+	Missing Fonts
+	Missing fonts
+	Navigation views
+	No line
+	Number of columns
+	Number of rows
+	Object frame
+	Old menu keys
+	only the desktop app has several windows
+	OpenDocument Text Template (*.ott)
+	Order
+	Own name and code
+	Paragraph Tools
+	Paragraph\nTools
+	Paste as Nested Table
+	Pick a template on the desktop app
+	Picked objects
+	Picture source
+	Preferred width
+	Provider
+	Put the caret in a table first.
+	Recipients
+	Record
+	Records
+	Remove Extra Spaces
+	Remove Leading Spaces
+	Remove Line Breaks
+	Reopen this comment to recover its draft.
+	Repeated word
+	Row height is
+	Screen Paper Color
+	Screen Text Smoothing
+	Select a shape, text box or drawing canvas to format it.
+	Select Canvas Member
+	Separate Paragraphs
+	set your name in File › Options
+	Sheets
+	Show {row}
+	Solid line
+	Specify height
+	Status count
+	Stop color
+	Stop recording first
+	Style Sets
+	Table direction
+	Table gridlines
+	Table styles are edited from Table Design.
+	Task Panes
+	Template
+	Text box frame
+	Text cursor
+	Text direction
+	That place is no longer in the document.
+	The comment was removed. Its draft could not be saved.
+	The picture on the clipboard couldn't be read: {error}
+	The preview could not be drawn
+	This comment is resolved. Reopen it to save the draft.
+	turn on View Side by Side first
+	Turning object
+	Use a key combination with Ctrl, Alt or a function key.
+	Vertical alignment
+	Word template
+	Zoom to
+	{status} (not compared: {items})
