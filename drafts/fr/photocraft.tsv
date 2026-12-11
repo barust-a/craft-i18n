@@ -1,0 +1,82 @@
+# Drafts of locales/fr/photocraft.tsv: rows not yet accepted by a Reviewer.
+	A file is still being placed; try again when it has finished.
+	Add Path to Selection
+	Answer the open import question first, then import this file again.
+	Arrange Panels
+	Batch preview
+	browser preset storage timed out
+	Calculating…
+	Cancelled placing {name}
+smartSvg	Choose the application used to edit this SVG:
+	Close Other Panels in Group
+	Cooling Filter (80)
+	Cooling Filter (82)
+	Cooling Filter (LBB)
+	CPU Rendering
+	Data Sets as Files is unavailable on the web
+	Delete Hidden Layers
+	Drag to move the selected path
+	Drawn on the CPU: {reason}. Click for System Info.
+	Dropped files weren't placed: their document was closed.
+	Dropped files weren't placed: too many are waiting for their document.
+smartSvg	Edit SVG Smart Object
+	Export As: {n} layers
+	Exported {n} files
+	Fill from History
+	Flow:
+	High Memory Photoshop Document
+	Import as New Group
+	Import as New Group keeps “{group}” and adds the file as a new group beside it.
+	Layer Effects
+	Lining
+	Load Luminosity
+	Minimize Panel
+	Numerals
+	Open Panel in Own Window
+	Opening this document uses more memory and may slow down your computer or other running applications.
+	Opening “{name}” requires an estimated {est} GiB of memory ({avail} GiB available).
+	Opening “{name}” requires an estimated {est} GiB of memory. The available memory could not be measured.
+smartSvg	Other application
+smartSvg	PhotoCraft (internal editor)
+	Proportional
+	Proportional Lining
+	Proportional Oldstyle
+	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.
+smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.
+	Select Layer Under Cursor
+	Set 1
+	Set 10
+	Set 11
+	Set 12
+	Set 13
+	Set 14
+	Set 15
+	Set 16
+	Set 17
+	Set 18
+	Set 19
+	Set 2
+	Set 20
+	Set 3
+	Set 4
+	Set 5
+	Set 6
+	Set 7
+	Set 8
+	Set 9
+smartSvg	Stop syncing this Smart Object
+	Stylistic Sets
+	Subtract Path from Selection
+smartSvg	SVG editor opened. Save the SVG to update this Smart Object.
+	Tabular
+	Tabular Lining
+	Tabular Oldstyle
+	Target Layer Mask
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).
+smartSvg	Updates wait while another document or an editing dialog is active.
+	Warming Filter (81)
+	Warming Filter (LBA)
+	{message} into “{group}”
+	{ok} written to {dir}
+@plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed
