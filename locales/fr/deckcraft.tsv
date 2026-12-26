@@ -889,7 +889,7 @@ dash style	Dash	Tiret
 	Offset top	Décalage en haut
 	Opening {name}…	Ouverture de {name}…
 	Orthographic front	Orthographique, de face
-	Outer	Externe
+	Outer	Extérieure
 	Outline (.txt)	Plan (.txt)
 	Outline/RTF (.rtf)	Plan/RTF (.rtf)
 	Oval ends	Extrémités ovales
@@ -983,7 +983,7 @@ dash style	Dash	Tiret
 	Square Dot	Points carrés
 	Stacked Area	Aires empilées
 	Stacked Bar	Barres empilées
-	Stacked Column	Colonnes empilées
+	Stacked Column	Histogramme empilé
 	Stacked Line	Courbes empilées
 	Stealth end	Flèche effilée à la fin
 	Still opening {name}	Ouverture de {name} toujours en cours
@@ -1051,8 +1051,8 @@ dash style	Dash	Tiret
 	Grab bag	En vrac
 	in	po
 	Media control	Commande multimédia
-	Narrow horizontal	Horizontales étroites
-	Narrow vertical	Verticales étroites
+	Narrow horizontal	Horizontal étroit
+	Narrow vertical	Vertical étroit
 	No Recolor	Aucune recoloration
 	nothing to print: no presentation is open	rien à imprimer : aucune présentation n'est ouverte
 	open a presentation first	ouvrez d'abord une présentation
@@ -1073,7 +1073,7 @@ dash style	Dash	Tiret
 	size (pt)	taille (pt)
 	Small checkerboard	Petit damier
 	Small confetti	Petits confettis
-	Small grid	Petit quadrillage
+	Small grid	Petite grille
 	Solid diamond	Losanges pleins
 	Text Options	Options de texte
 	Thick Thin	Épais fin
@@ -1083,10 +1083,10 @@ dash style	Dash	Tiret
 	Top left	En haut à gauche
 	Top right	En haut à droite
 	updates are handled by the browser: reload the page	les mises à jour sont gérées par le navigateur : rechargez la page
-	Upward diagonal	Diagonales montantes
+	Upward diagonal	Diagonale montante
 	URL…	URL…
-	Wide downward diagonal	Diagonales larges descendantes
-	Wide upward diagonal	Diagonales larges montantes
+	Wide downward diagonal	Diagonale descendante large
+	Wide upward diagonal	Diagonale montante large
 	X Rotation	Rotation X
 	Y Rotation	Rotation Y
 	Z Rotation	Rotation Z
